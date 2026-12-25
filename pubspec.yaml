@@ -1,0 +1,17 @@
+name: fpc_remote
+description: Lightweight remote viewer for the R&S FPC1500.
+publish_to: none
+version: 0.3.0+3
+environment:
+  sdk: '>=3.6.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.3.5
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+flutter:
+  uses-material-design: true
+  assets:
+    - branding/icon.png
